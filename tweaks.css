@@ -1,0 +1,58 @@
+/* Farra OS — tweak variants (body classes set by tweaks.jsx) */
+
+/* ---------- Material: glass ---------- */
+.tw-mat-glass #menubar{background:rgba(255,255,255,.10);backdrop-filter:blur(44px) saturate(2);-webkit-backdrop-filter:blur(44px) saturate(2)}
+.tw-mat-glass #dock{background:rgba(255,255,255,.13);backdrop-filter:blur(44px) saturate(2);-webkit-backdrop-filter:blur(44px) saturate(2)}
+.tw-mat-glass .widget{background:color-mix(in srgb,var(--surface-window) 42%,transparent);backdrop-filter:blur(44px) saturate(2);-webkit-backdrop-filter:blur(44px) saturate(2)}
+.tw-mat-glass .window{background:color-mix(in srgb,var(--surface-window) 55%,transparent);backdrop-filter:blur(50px) saturate(1.8);-webkit-backdrop-filter:blur(50px) saturate(1.8)}
+.tw-mat-glass .titlebar{background:transparent}
+.tw-mat-glass .sidebar{background:color-mix(in srgb,var(--material-thick) 50%,transparent)}
+.tw-mat-glass .win-content{background:color-mix(in srgb,var(--surface-content) 80%,transparent)}
+.tw-mat-glass .finder-toolbar{background:transparent}
+.tw-mat-glass #ctx{background:color-mix(in srgb,var(--material-thick) 60%,transparent);backdrop-filter:blur(44px) saturate(1.8);-webkit-backdrop-filter:blur(44px) saturate(1.8)}
+/* ---------- Material: solid ---------- */
+.tw-mat-solid #menubar{background:var(--surface-window);backdrop-filter:none;-webkit-backdrop-filter:none;color:var(--text-primary);box-shadow:inset 0 -0.5px 0 var(--separator)}
+.tw-mat-solid #menubar .mb:hover{background:var(--control-fill-hover)}
+.tw-mat-solid #dock{background:var(--surface-window);backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:inset 0 0 0 .5px var(--separator),0 10px 30px rgba(0,0,0,.28)}
+.tw-mat-solid .widget{background:var(--surface-window);backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:inset 0 0 0 .5px var(--separator),0 10px 30px rgba(0,0,0,.2)}
+.tw-mat-solid .window{background:var(--surface-window)}
+.tw-mat-solid .titlebar{background:var(--surface-window);backdrop-filter:none;-webkit-backdrop-filter:none}
+.tw-mat-solid .sidebar{background:var(--surface-window);backdrop-filter:none;-webkit-backdrop-filter:none}
+.tw-mat-solid #ctx{background:var(--surface-window);backdrop-filter:none;-webkit-backdrop-filter:none;border-color:var(--separator)}
+.tw-mat-solid .dock-item .tip{backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--surface-window)}
+
+/* ---------- Accent tints ---------- */
+.tw-accent-purple{--accent:#8b5ce0}
+.tw-accent-orange{--accent:#e0862f}
+.tw-accent-graphite{--accent:#7d828c}
+.tw-accent-purple .folder .back{background:linear-gradient(180deg,#c0a0fa 0%,#8757e0 100%)}
+.tw-accent-purple .folder .tab{background:linear-gradient(180deg,#cdb2ff 0%,#9d6ff0 100%)}
+.tw-accent-purple .folder .front{background:linear-gradient(180deg,rgba(203,170,255,.95) 0%,rgba(146,101,236,.95) 100%)}
+.tw-accent-orange .folder .back{background:linear-gradient(180deg,#ffc078 0%,#e08a3a 100%)}
+.tw-accent-orange .folder .tab{background:linear-gradient(180deg,#ffce8e 0%,#f0a355 100%)}
+.tw-accent-orange .folder .front{background:linear-gradient(180deg,rgba(255,202,150,.95) 0%,rgba(240,152,72,.95) 100%)}
+.tw-accent-graphite .folder .back{background:linear-gradient(180deg,#b8bcc4 0%,#7d828c 100%)}
+.tw-accent-graphite .folder .tab{background:linear-gradient(180deg,#c6cad2 0%,#90959f 100%)}
+.tw-accent-graphite .folder .front{background:linear-gradient(180deg,rgba(190,196,206,.95) 0%,rgba(132,138,150,.95) 100%)}
+.tw-accent-purple .desk-icon.selected,.tw-accent-orange .desk-icon.selected,.tw-accent-graphite .desk-icon.selected{background:color-mix(in srgb,var(--accent) 32%,transparent)}
+.tw-accent-purple .desk-icon.selected .label,.tw-accent-orange .desk-icon.selected .label,.tw-accent-graphite .desk-icon.selected .label{background:var(--accent)}
+
+/* ---------- Motion: calm ---------- */
+.tw-mo-calm .window{transform:none;transition:opacity .4s ease}
+.tw-mo-calm .window.minimizing{transform:none;transition:opacity .35s ease}
+.tw-mo-calm .dock-item.bounce img{animation:none}
+.tw-mo-calm .dock-item img{transition:transform .3s ease}
+.tw-mo-calm .widget:active{transform:none;filter:brightness(.94)}
+.tw-mo-calm .proj-card:hover{transform:none}
+.tw-mo-calm .ios-app{transition:opacity .3s ease}
+/* ---------- Motion: playful ---------- */
+.tw-mo-playful .window{transform:scale(.8);transition:opacity .18s ease,transform .42s cubic-bezier(.2,1.45,.32,1)}
+.tw-mo-playful .window.open{transform:scale(1)}
+.tw-mo-playful .window.closing{transform:scale(.78)}
+.tw-mo-playful .dock-item img{transition:transform .22s cubic-bezier(.3,1.6,.3,1)}
+.tw-mo-playful .dock-item.bounce img{animation:twbounce .6s cubic-bezier(.3,.8,.3,1.2)}
+@keyframes twbounce{0%,100%{transform:translateY(0)}35%{transform:translateY(-28px)}70%{transform:translateY(-4px)}}
+.tw-mo-playful .widget:active{transform:scale(.94)}
+.tw-mo-playful .proj-card:hover{transform:translateY(-6px) scale(1.012)}
+.tw-mo-playful .desk-icon:active .folder{transform:scale(.9)}
+.tw-mo-playful .folder{transition:transform .18s cubic-bezier(.3,1.5,.3,1)}

@@ -1,0 +1,56 @@
+/* ============================================================
+   FarraOS — Typography
+   The kit is built on Apple's SF Pro. SF Pro ships with macOS/iOS
+   and is not redistributable as a webfont, so we bind to the system
+   font (authentic SF on Apple hardware) with a graceful fallback.
+   Text-style scale mirrors the Apple Human Interface text styles as
+   used in the source file (Caption2 = 10px / 590, etc).
+   ============================================================ */
+
+:root {
+  /* Font families */
+  --font-system: "SF Pro", "SF Pro Text", -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-display: "SF Pro Display", "SF Pro", -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-rounded: "SF Pro Rounded", "SF Pro", -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "SF Mono", ui-monospace, "SFMono-Regular", Menlo, Monaco,
+    "Cascadia Mono", Consolas, monospace;
+
+  /* Weights (match SF Pro optical weights seen in the file) */
+  --weight-regular: 400;
+  --weight-medium: 510;   /* SF Pro "Medium" as authored in the file */
+  --weight-semibold: 590; /* SF Pro "Semibold" */
+  --weight-bold: 700;
+  --weight-heavy: 800;
+
+  /* Text-style scale — size / line-height (Apple HIG, macOS) */
+  --type-largetitle-size: 26px;   --type-largetitle-line: 32px;
+  --type-title1-size: 22px;       --type-title1-line: 26px;
+  --type-title2-size: 17px;       --type-title2-line: 22px;
+  --type-title3-size: 15px;       --type-title3-line: 20px;
+  --type-headline-size: 13px;     --type-headline-line: 16px;
+  --type-body-size: 13px;         --type-body-line: 16px;
+  --type-callout-size: 12px;      --type-callout-line: 15px;
+  --type-subheadline-size: 11px;  --type-subheadline-line: 14px;
+  --type-footnote-size: 10px;     --type-footnote-line: 13px;
+  --type-caption1-size: 10px;     --type-caption1-line: 13px;
+  --type-caption2-size: 10px;     --type-caption2-line: 13px;
+
+  /* Control label — 13px medium, the workhorse of the kit */
+  --type-control-size: 13px;      --type-control-line: 16px;
+}
+
+/* Text-style utility classes */
+.text-largetitle  { font: var(--weight-regular) var(--type-largetitle-size)/var(--type-largetitle-line) var(--font-display); letter-spacing: 0.011em; }
+.text-title1      { font: var(--weight-regular) var(--type-title1-size)/var(--type-title1-line) var(--font-display); letter-spacing: 0.008em; }
+.text-title2      { font: var(--weight-regular) var(--type-title2-size)/var(--type-title2-line) var(--font-display); }
+.text-title3      { font: var(--weight-regular) var(--type-title3-size)/var(--type-title3-line) var(--font-display); }
+.text-headline    { font: var(--weight-semibold) var(--type-headline-size)/var(--type-headline-line) var(--font-system); }
+.text-body        { font: var(--weight-regular) var(--type-body-size)/var(--type-body-line) var(--font-system); }
+.text-callout     { font: var(--weight-regular) var(--type-callout-size)/var(--type-callout-line) var(--font-system); }
+.text-subheadline { font: var(--weight-regular) var(--type-subheadline-size)/var(--type-subheadline-line) var(--font-system); }
+.text-footnote    { font: var(--weight-regular) var(--type-footnote-size)/var(--type-footnote-line) var(--font-system); }
+.text-caption1    { font: var(--weight-regular) var(--type-caption1-size)/var(--type-caption1-line) var(--font-system); }
+.text-caption2    { font: var(--weight-semibold) var(--type-caption2-size)/var(--type-caption2-line) var(--font-system); }

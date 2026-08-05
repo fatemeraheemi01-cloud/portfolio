@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Farra OS</title>
+<link rel="stylesheet" href="design-system/fig-tokens.css">
+<link rel="stylesheet" href="design-system/typography.css">
+<link rel="stylesheet" href="design-system/semantic.css">
+<link rel="stylesheet" href="desktop.css">
+<link rel="stylesheet" href="tweaks.css">
+</head>
+<body>
+
+<!-- Wallpaper -->
+<div id="wallpaper"></div>
+
+<!-- Boot splash -->
+<div id="boot">
+  <span class="apple">
+    <svg width="60" height="72" viewBox="0 0 14 16" fill="currentColor" color="#fff"><path d="M9.6 8.5c0-1.6 1.3-2.4 1.4-2.4-.8-1.1-2-1.3-2.4-1.3-1-.1-2 .6-2.5.6-.5 0-1.3-.6-2.1-.6-1.1 0-2.1.6-2.7 1.6-1.1 2-.3 4.9.8 6.5.5.8 1.2 1.7 2 1.6.8 0 1.1-.5 2.1-.5s1.2.5 2.1.5c.9 0 1.4-.8 1.9-1.6.6-.9.9-1.8.9-1.8s-1.5-.6-1.5-2.6zM8.1 3.8c.4-.5.7-1.3.6-2-.6 0-1.4.4-1.8.9-.4.5-.8 1.2-.7 2 .7 0 1.4-.4 1.9-.9z"/></svg>
+  </span>
+  <div class="bar"><i></i></div>
+</div>
+
+<!-- Desktop -->
+<div id="desktop">
+
+  <!-- Menu bar -->
+  <div id="menubar">
+    <span class="apple">
+      <svg width="15" height="17" viewBox="0 0 14 16" fill="currentColor"><path d="M9.6 8.5c0-1.6 1.3-2.4 1.4-2.4-.8-1.1-2-1.3-2.4-1.3-1-.1-2 .6-2.5.6-.5 0-1.3-.6-2.1-.6-1.1 0-2.1.6-2.7 1.6-1.1 2-.3 4.9.8 6.5.5.8 1.2 1.7 2 1.6.8 0 1.1-.5 2.1-.5s1.2.5 2.1.5c.9 0 1.4-.8 1.9-1.6.6-.9.9-1.8.9-1.8s-1.5-.6-1.5-2.6zM8.1 3.8c.4-.5.7-1.3.6-2-.6 0-1.4.4-1.8.9-.4.5-.8 1.2-.7 2 .7 0 1.4-.4 1.9-.9z"/></svg>
+    </span>
+    <button class="mb app" id="mb-app">Finder</button>
+    <button class="mb">File</button>
+    <button class="mb">Edit</button>
+    <button class="mb">View</button>
+    <button class="mb">Go</button>
+    <button class="mb">Window</button>
+    <button class="mb">Help</button>
+    <span class="spacer"></span>
+    <span class="status">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h.01"/><path d="M2 8.82a15 15 0 0 1 20 0"/><path d="M5 12.859a10 10 0 0 1 14 0"/><path d="M8.5 16.429a5 5 0 0 1 7 0"/></svg>
+      <svg width="26" height="13" viewBox="0 0 26 13" fill="none"><rect x="1" y="2.5" width="21" height="9" rx="2.4" stroke="currentColor" stroke-width="1" opacity=".5"/><rect x="2.6" y="4.1" width="16" height="5.8" rx="1.2" fill="currentColor"/><rect x="23" y="5" width="2" height="4" rx="1" fill="currentColor" opacity=".5"/></svg>
+      <span id="clock">Mon 9:41 AM</span>
+    </span>
+  </div>
+
+  <!-- Desktop widgets -->
+  <div id="widgets"></div>
+
+  <!-- Desktop folder icons -->
+  <div id="desktop-icons">
+    <div class="desk-icon" data-app="projects" title="Double-click to open">
+      <div class="folder"><span class="tab"></span><span class="back"></span><span class="front"></span></div>
+      <span class="label">Projects</span>
+    </div>
+    <div class="desk-icon" data-app="about">
+      <div class="folder"><span class="tab"></span><span class="back"></span><span class="front"></span></div>
+      <span class="label">About Me</span>
+    </div>
+    <div class="desk-icon" data-app="resume">
+      <div class="folder"><span class="tab"></span><span class="back"></span><span class="front"></span></div>
+      <span class="label">Résumé</span>
+    </div>
+    <div class="desk-icon" data-app="contact">
+      <div class="folder"><span class="tab"></span><span class="back"></span><span class="front"></span></div>
+      <span class="label">Contact</span>
+    </div>
+  </div>
+
+  <!-- Windows mount here -->
+  <div id="windows"></div>
+
+  <!-- Dock -->
+  <div id="dock-wrap"><div id="dock"></div></div>
+
+  <!-- Desktop context menu -->
+  <div id="ctx">
+    <div class="ci" data-ctx="wallpaper">Change Wallpaper…</div>
+    <div class="ci" data-ctx="about">About This Portfolio</div>
+    <div class="sep"></div>
+    <div class="ci">New Folder</div>
+    <div class="ci">Clean Up</div>
+  </div>
+
+</div>
+
+<!-- iOS shell (mobile) -->
+<div id="ios">
+  <div class="ios-status">
+    <span class="ios-time" id="ios-time">9:41</span>
+    <span class="ios-pill"></span>
+    <span class="ios-icons">
+      <svg width="17" height="11" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="2.6" width="3" height="8.4" rx="1"/><rect x="13.5" y="0" width="3" height="11" rx="1"/></svg>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h.01"/><path d="M2 8.82a15 15 0 0 1 20 0"/><path d="M5 12.859a10 10 0 0 1 14 0"/><path d="M8.5 16.429a5 5 0 0 1 7 0"/></svg>
+      <svg width="25" height="12" viewBox="0 0 26 13" fill="none"><rect x="1" y="1.5" width="21" height="10" rx="3" stroke="currentColor" stroke-width="1" opacity=".45"/><rect x="2.6" y="3.1" width="16" height="6.8" rx="1.6" fill="currentColor"/><rect x="23" y="4.6" width="2" height="3.8" rx="1" fill="currentColor" opacity=".45"/></svg>
+    </span>
+  </div>
+  <div class="ios-home" id="ios-home"></div>
+  <div class="ios-dock" id="ios-dock"></div>
+  <div class="ios-apps" id="ios-apps"></div>
+  <div class="ios-home-bar" id="ios-home-bar"></div>
+</div>
+<div id="tweaks-root"></div>
+<script src="image-slot.js"></script>
+<script src="desktop.js"></script>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script type="text/babel" src="tweaks-panel.jsx"></script>
+<script type="text/babel" src="tweaks.jsx"></script>
+</body>
+</html>

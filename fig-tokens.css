@@ -1,0 +1,494 @@
+/* Generated from Figma Variables. First mode = :root default.
+   FLOAT tokens are unitless — multiply by 1px in calc() where a length is needed. */
+
+:root {
+  --accents-blue-2: rgb(0,136,255); /* @kind color */
+  --accents-blue: rgb(0,136,255); /* @kind color */
+  --accents-brown: rgb(172,127,94); /* @kind color */
+  --accents-cyan: rgb(0,192,232); /* @kind color */
+  --accents-green: rgb(52,199,89); /* @kind color */
+  --accents-indigo: rgb(97,85,245); /* @kind color */
+  --accents-mint: rgb(0,200,179); /* @kind color */
+  --accents-orange: rgb(255,141,40); /* @kind color */
+  --accents-pink: rgb(255,45,85); /* @kind color */
+  --accents-purple: rgb(203,48,224); /* @kind color */
+  --accents-red: rgb(255,56,60); /* @kind color */
+  --accents-teal: rgb(0,195,208); /* @kind color */
+  --accents-vibrant-blue: rgb(0,120,240); /* @kind color */
+  --accents-vibrant-brown: rgb(158,115,84); /* @kind color */
+  --accents-vibrant-cyan: rgb(0,171,207); /* @kind color */
+  --accents-vibrant-green: rgb(38,191,77); /* @kind color */
+  --accents-vibrant-indigo: rgb(92,80,230); /* @kind color */
+  --accents-vibrant-mint: rgb(0,189,169); /* @kind color */
+  --accents-vibrant-orange: rgb(245,134,37); /* @kind color */
+  --accents-vibrant-pink: rgb(245,35,75); /* @kind color */
+  --accents-vibrant-purple: rgb(183,43,201); /* @kind color */
+  --accents-vibrant-red: rgb(245,47,50); /* @kind color */
+  --accents-vibrant-teal: rgb(0,179,191); /* @kind color */
+  --accents-vibrant-yellow: rgb(245,194,0); /* @kind color */
+  --accents-yellow: rgb(255,204,0); /* @kind color */
+  --arrow-button-font-size: 11;
+  --button-padding-horizontal: 7;
+  --button-radius: var(--global-radius);
+  --button-vertical-padding: 2;
+  --checkbox-checkbox-disabled: rgb(255,153,0); /* @kind color */
+  --checkboxes-height-checkmark: 7.55;
+  --checkboxes-radius: 3.5;
+  --checkboxes-width-checkmark: 7.78;
+  --checkboxes-width: var(--radio-button-width);
+  --colors-blue: rgb(0,136,255); /* @kind color */
+  --colors-indigo: rgb(97,85,245); /* @kind color */
+  --combo-button-font-size-chevron: 9;
+  --combo-button-inset: 2;
+  --combo-button-radius-button: 2.5;
+  --combo-button-width-button: 16;
+  --component-fill-2: rgb(245,245,245); /* @kind color */
+  --component-fill: rgb(245,245,245); /* @kind color */
+  --component-stroke-2: var(--colors-indigo); /* @kind color */
+  --component-stroke: var(--accents-indigo); /* @kind color */
+  --controls-destructive-red: rgb(255,56,60); /* @kind color */
+  --controls-tint: rgb(13,111,255); /* @kind color */
+  --cursor-height: 14;
+  --dial-height-knob: 4;
+  --dial-inset-knob: 2;
+  --disclosure-font-size: 7.5;
+  --disclosure-height-symbol: 16;
+  --fields-font-size-search-glyph: 11;
+  --fields-inset-left: 6;
+  --fields-inset-right: 2;
+  --fields-leading-search-glyph: 13;
+  --fills-opaque-primary: rgba(0,0,0,0.1); /* @kind color */
+  --fills-opaque-quaternary: rgba(0,0,0,0.03); /* @kind color */
+  --fills-opaque-quinary: rgba(0,0,0,0.02); /* @kind color */
+  --fills-opaque-secondary: rgba(0,0,0,0.08); /* @kind color */
+  --fills-opaque-tertiary: rgba(0,0,0,0.05); /* @kind color */
+  --fills-vibrant-use-plus-lighter-darker-primary: rgb(217,217,217); /* @kind color */
+  --fills-vibrant-use-plus-lighter-darker-quaternary: rgb(247,247,247); /* @kind color */
+  --fills-vibrant-use-plus-lighter-darker-quinary: rgb(251,251,251); /* @kind color */
+  --fills-vibrant-use-plus-lighter-darker-secondary: rgb(230,230,230); /* @kind color */
+  --fills-vibrant-use-plus-lighter-darker-tertiary: rgb(242,242,242); /* @kind color */
+  --global-font-size: 10;
+  --global-height: 16;
+  --global-radius: 4;
+  --glyphs-neutral-disabled: var(--labels-vibrant-use-plus-lighter-darker-tertiary); /* @kind color */
+  --glyphs-neutral-idle: var(--labels-vibrant-use-plus-lighter-darker-primary); /* @kind color */
+  --glyphs-primary-disabeld: rgba(255,255,255,0.5); /* @kind color */
+  --glyphs-primary-idle: rgb(255,255,255); /* @kind color */
+  --grays-black: rgb(0,0,0); /* @kind color */
+  --grays-gray: rgb(142,142,147); /* @kind color */
+  --grays-white: rgb(255,255,255); /* @kind color */
+  --labels-primary: rgba(0,0,0,0.85); /* @kind color */
+  --labels-quaternary: rgba(0,0,0,0.1); /* @kind color */
+  --labels-quinary: rgba(0,0,0,0.05); /* @kind color */
+  --labels-secondary: rgba(0,0,0,0.5); /* @kind color */
+  --labels-seximal: rgba(0,0,0,0.03); /* @kind color */
+  --labels-tertiary: rgba(0,0,0,0.25); /* @kind color */
+  --labels-vibrant-use-plus-lighter-darker-primary: rgb(26,26,26); /* @kind color */
+  --labels-vibrant-use-plus-lighter-darker-quaternary: rgb(217,217,217); /* @kind color */
+  --labels-vibrant-use-plus-lighter-darker-quinary: rgb(230,230,230); /* @kind color */
+  --labels-vibrant-use-plus-lighter-darker-secondary: rgb(114,114,114); /* @kind color */
+  --labels-vibrant-use-plus-lighter-darker-tertiary: rgb(191,191,191); /* @kind color */
+  --labels-white: rgb(255,255,255); /* @kind color */
+  --liquid-glass-depth-medium-and-large: 16;
+  --liquid-glass-depth-regular: 16;
+  --liquid-glass-dispersion: 0;
+  --liquid-glass-frost-large: 14;
+  --liquid-glass-frost-medium: 12;
+  --liquid-glass-frost-regular: 7;
+  --liquid-glass-light-angle: -45;
+  --liquid-glass-opacity: 60;
+  --liquid-glass-refraction: 100;
+  --liquid-glass-splay-medium-and-large: 6;
+  --liquid-glass-splay-regular: 6;
+  --material-medium: rgba(246,246,246,0.6); /* @kind color */
+  --material-thick: rgba(246,246,246,0.72); /* @kind color */
+  --material-thin: rgba(246,246,246,0.48); /* @kind color */
+  --material-ultra-thick: rgba(246,246,246,0.84); /* @kind color */
+  --material-ultra-thin: rgba(246,246,246,0.36); /* @kind color */
+  --menu-font-size-symbol: 11;
+  --menu-font-size: 10;
+  --menu-height: 19;
+  --menu-inset-bottom-header: 2;
+  --menu-inset-left-header: 12;
+  --menu-inset-separator: 12;
+  --menu-inset-top-header: 3;
+  --menu-width-symbol: 6;
+  --miscellaneous-arrow-button-background-disabled: rgb(255,0,0); /* @kind color */
+  --miscellaneous-arrow-button-background-enabled: rgb(255,0,0); /* @kind color */
+  --mode-2: "Content Area";
+  --mode: "Light";
+  --popup-font-size-chevron: 10;
+  --popup-inset-left: 7;
+  --radio-button-height-dash: 1.7;
+  --radio-button-spacing: 3;
+  --radio-button-width-dash: 5.5;
+  --radio-button-width-dot: 4;
+  --radio-button-width: 12;
+  --scroll-edge-effect-blur-radius: 10;
+  --section-fill: rgb(245,245,245); /* @kind color */
+  --section-stroke: rgba(0,0,0,0.4); /* @kind color */
+  --segmented-control-height-separator: 10;
+  --segmented-control-margins: 6;
+  --separator-vibrant: rgba(60,60,67,0.29); /* @kind color */
+  --shadow-blur-bg: 60;
+  --shadow-blur-layer: 30;
+  --slider-knob-height-ticks-clicked: 20;
+  --slider-knob-height-ticks: 16;
+  --slider-knob-height: 12;
+  --slider-knob-inset: 2;
+  --slider-knob-width-ticks-clicked: 10;
+  --slider-knob-width-ticks: 8;
+  --slider-knob-width: 16;
+  --slider-track-inset-horizontal: 1;
+  --slider-track-inset-vertical: 1;
+  --slider-track-tick-spacing: 2;
+  --stepper-font-size: 8;
+  --stepper-radius: 4;
+  --stepper-width-separator: 9;
+  --stepper-width: 13;
+  --subcomponent-fill-2: rgb(170,170,170); /* @kind color */
+  --subcomponent-fill: rgb(170,170,170); /* @kind color */
+  --subcomponent-stroke-2: rgba(0,0,0,0.4); /* @kind color */
+  --subcomponent-stroke: rgba(0,0,0,0.4); /* @kind color */
+  --switch-height-track: var(--global-height);
+  --switch-inset-knob: 1.5;
+  --switch-width-knob: 21;
+  --switch-width-track: 36;
+  --test: 6;
+}
+
+:root[data-theme="dark"], .dark {
+  --accents-blue-2: rgb(0,145,255); /* @kind color */
+  --accents-blue-2: rgb(92,184,255); /* @kind color */
+  --accents-blue: rgb(0,145,255); /* @kind color */
+  --accents-brown: rgb(183,138,102); /* @kind color */
+  --accents-cyan: rgb(60,211,254); /* @kind color */
+  --accents-green: rgb(48,209,88); /* @kind color */
+  --accents-indigo: rgb(109,124,255); /* @kind color */
+  --accents-mint: rgb(0,218,195); /* @kind color */
+  --accents-orange: rgb(255,146,48); /* @kind color */
+  --accents-pink: rgb(255,55,95); /* @kind color */
+  --accents-purple: rgb(219,52,242); /* @kind color */
+  --accents-red: rgb(255,66,69); /* @kind color */
+  --accents-teal: rgb(0,210,224); /* @kind color */
+  --accents-vibrant-blue: rgb(10,153,255); /* @kind color */
+  --accents-vibrant-brown: rgb(194,150,114); /* @kind color */
+  --accents-vibrant-cyan: rgb(71,216,252); /* @kind color */
+  --accents-vibrant-green: rgb(59,219,99); /* @kind color */
+  --accents-vibrant-indigo: rgb(113,99,255); /* @kind color */
+  --accents-vibrant-mint: rgb(45,224,205); /* @kind color */
+  --accents-vibrant-orange: rgb(255,158,51); /* @kind color */
+  --accents-vibrant-pink: rgb(255,65,105); /* @kind color */
+  --accents-vibrant-purple: rgb(230,71,252); /* @kind color */
+  --accents-vibrant-red: rgb(255,71,71); /* @kind color */
+  --accents-vibrant-teal: rgb(45,215,224); /* @kind color */
+  --accents-vibrant-yellow: rgb(255,224,20); /* @kind color */
+  --accents-yellow: rgb(255,214,0); /* @kind color */
+  --checkbox-checkbox-disabled: rgb(255,153,0); /* @kind color */
+  --colors-blue: rgb(0,145,255); /* @kind color */
+  --colors-blue: rgb(92,184,255); /* @kind color */
+  --colors-indigo: rgb(107,93,255); /* @kind color */
+  --colors-indigo: rgb(167,170,255); /* @kind color */
+  --controls-destructive-red: rgb(0,0,0); /* @kind color */
+  --controls-tint: rgb(0,0,0); /* @kind color */
+  --fills-opaque-primary: rgba(255,255,255,0.1); /* @kind color */
+  --fills-opaque-quaternary: rgba(255,255,255,0.03); /* @kind color */
+  --fills-opaque-quinary: rgba(255,255,255,0.02); /* @kind color */
+  --fills-opaque-secondary: rgba(255,255,255,0.08); /* @kind color */
+  --fills-opaque-tertiary: rgba(255,255,255,0.05); /* @kind color */
+  --fills-vibrant-use-plus-lighter-darker-primary: rgb(36,36,36); /* @kind color */
+  --fills-vibrant-use-plus-lighter-darker-quaternary: rgb(9,9,9); /* @kind color */
+  --fills-vibrant-use-plus-lighter-darker-quinary: rgb(7,7,7); /* @kind color */
+  --fills-vibrant-use-plus-lighter-darker-secondary: rgb(20,20,20); /* @kind color */
+  --fills-vibrant-use-plus-lighter-darker-tertiary: rgb(13,13,13); /* @kind color */
+  --glyphs-neutral-disabled: var(--labels-vibrant-use-plus-lighter-darker-tertiary); /* @kind color */
+  --glyphs-neutral-idle: var(--labels-vibrant-use-plus-lighter-darker-primary); /* @kind color */
+  --glyphs-primary-disabeld: rgba(255,255,255,0.5); /* @kind color */
+  --glyphs-primary-idle: rgb(255,255,255); /* @kind color */
+  --grays-black: rgb(0,0,0); /* @kind color */
+  --grays-gray: rgb(152,152,159); /* @kind color */
+  --grays-white: rgb(255,255,255); /* @kind color */
+  --labels-primary: rgba(255,255,255,0.85); /* @kind color */
+  --labels-quaternary: rgba(255,255,255,0.1); /* @kind color */
+  --labels-quinary: rgba(255,255,255,0.05); /* @kind color */
+  --labels-secondary: rgba(255,255,255,0.55); /* @kind color */
+  --labels-seximal: rgba(255,255,255,0.03); /* @kind color */
+  --labels-tertiary: rgba(255,255,255,0.25); /* @kind color */
+  --labels-vibrant-use-plus-lighter-darker-primary: rgb(245,245,245); /* @kind color */
+  --labels-vibrant-use-plus-lighter-darker-quaternary: rgb(38,38,38); /* @kind color */
+  --labels-vibrant-use-plus-lighter-darker-quinary: rgb(17,17,17); /* @kind color */
+  --labels-vibrant-use-plus-lighter-darker-secondary: rgb(138,138,138); /* @kind color */
+  --labels-vibrant-use-plus-lighter-darker-tertiary: rgb(64,64,64); /* @kind color */
+  --labels-white: rgb(255,255,255); /* @kind color */
+  --material-medium: rgba(40,40,40,0.6); /* @kind color */
+  --material-thick: rgba(40,40,40,0.7); /* @kind color */
+  --material-thin: rgba(40,40,40,0.5); /* @kind color */
+  --material-ultra-thick: rgba(40,40,40,0.8); /* @kind color */
+  --material-ultra-thin: rgba(40,40,40,0.4); /* @kind color */
+  --miscellaneous-arrow-button-background-disabled: rgb(255,0,0); /* @kind color */
+  --miscellaneous-arrow-button-background-enabled: rgb(255,0,0); /* @kind color */
+  --mode: "Dark";
+  --separator-vibrant: rgb(64,64,66); /* @kind color */
+}
+
+:root[data-theme="light"], .light {
+  --accents-blue-2: rgb(30,110,244); /* @kind color */
+  --colors-blue: rgb(30,110,244); /* @kind color */
+  --colors-indigo: rgb(86,74,222); /* @kind color */
+}
+
+:root[data-mode="small"] {
+  --arrow-button-font-size: 13;
+  --button-padding-horizontal: 10;
+  --button-radius: var(--global-radius);
+  --button-vertical-padding: 3;
+  --checkboxes-height-checkmark: 8.93;
+  --checkboxes-radius: 4.5;
+  --checkboxes-width-checkmark: 9.31;
+  --checkboxes-width: var(--radio-button-width);
+  --combo-button-font-size-chevron: 10;
+  --combo-button-inset: 2;
+  --combo-button-radius-button: 3.5;
+  --combo-button-width-button: 20;
+  --cursor-height: 16;
+  --dial-height-knob: 5;
+  --dial-inset-knob: 2.5;
+  --disclosure-font-size: 8.5;
+  --disclosure-height-symbol: 21;
+  --fields-font-size-search-glyph: 13;
+  --fields-inset-left: 6;
+  --fields-inset-right: 2.5;
+  --fields-leading-search-glyph: 15;
+  --global-font-size: 11;
+  --global-height: 20;
+  --global-radius: 5;
+  --menu-font-size-symbol: 11;
+  --menu-font-size: 11;
+  --menu-height: 22;
+  --menu-inset-bottom-header: 3;
+  --menu-inset-left-header: 16;
+  --menu-inset-separator: 16;
+  --menu-inset-top-header: 4;
+  --menu-width-symbol: 10;
+  --popup-font-size-chevron: 11;
+  --popup-inset-left: 10;
+  --radio-button-height-dash: 2;
+  --radio-button-spacing: 3;
+  --radio-button-width-dash: 6.5;
+  --radio-button-width-dot: 4.8;
+  --radio-button-width: 14;
+  --segmented-control-height-separator: 12;
+  --segmented-control-margins: 8;
+  --slider-knob-height-ticks-clicked: 23;
+  --slider-knob-height-ticks: 18;
+  --slider-knob-height: 14;
+  --slider-knob-inset: 1;
+  --slider-knob-width-ticks-clicked: 13;
+  --slider-knob-width-ticks: 10;
+  --slider-knob-width: 18;
+  --slider-track-inset-horizontal: 1;
+  --slider-track-inset-vertical: 1;
+  --slider-track-tick-spacing: 2;
+  --stepper-font-size: 9;
+  --stepper-radius: 5;
+  --stepper-width-separator: 11;
+  --stepper-width: 17;
+  --switch-height-track: var(--global-height);
+  --switch-inset-knob: 2;
+  --switch-width-knob: 26;
+  --switch-width-track: 44;
+  --test: 6;
+}
+
+:root[data-mode="medium"] {
+  --arrow-button-font-size: 13;
+  --button-padding-horizontal: 16;
+  --button-radius: var(--global-radius);
+  --button-vertical-padding: 4;
+  --checkboxes-height-checkmark: 8.93;
+  --checkboxes-radius: 5.5;
+  --checkboxes-width-checkmark: 9.31;
+  --checkboxes-width: var(--radio-button-width);
+  --combo-button-font-size-chevron: 11;
+  --combo-button-inset: 2;
+  --combo-button-radius-button: 4.5;
+  --combo-button-width-button: 24;
+  --cursor-height: 18;
+  --dial-height-knob: 6;
+  --dial-inset-knob: 3;
+  --disclosure-font-size: 10;
+  --disclosure-height-symbol: 25;
+  --fields-font-size-search-glyph: 13;
+  --fields-inset-left: 8;
+  --fields-inset-right: 4;
+  --fields-leading-search-glyph: 15;
+  --global-font-size: 13;
+  --global-height: 24;
+  --global-radius: 6;
+  --menu-font-size-symbol: 13;
+  --menu-font-size: 13;
+  --menu-height: 24;
+  --menu-inset-bottom-header: 4;
+  --menu-inset-left-header: 18;
+  --menu-inset-separator: 18;
+  --menu-inset-top-header: 5;
+  --menu-width-symbol: 12;
+  --popup-font-size-chevron: 11;
+  --popup-inset-left: 12;
+  --radio-button-height-dash: 2;
+  --radio-button-spacing: 3;
+  --radio-button-width-dash: 6.5;
+  --radio-button-width-dot: 4.8;
+  --radio-button-width: 16;
+  --segmented-control-height-separator: 14;
+  --segmented-control-margins: 10;
+  --slider-knob-height-ticks-clicked: 16;
+  --slider-knob-height-ticks: 16;
+  --slider-knob-height: 16;
+  --slider-knob-inset: 0;
+  --slider-knob-width-ticks-clicked: 20;
+  --slider-knob-width-ticks: 20;
+  --slider-knob-width: 20;
+  --slider-track-inset-horizontal: 1;
+  --slider-track-inset-vertical: 1;
+  --slider-track-tick-spacing: 2;
+  --stepper-font-size: 12;
+  --stepper-radius: 6;
+  --stepper-width-separator: 14;
+  --stepper-width: 20;
+  --switch-height-track: var(--global-height);
+  --switch-inset-knob: 2;
+  --switch-width-knob: 32;
+  --switch-width-track: 54;
+  --test: 12;
+}
+
+:root[data-mode="large"] {
+  --arrow-button-font-size: 13;
+  --button-padding-horizontal: 16;
+  --button-radius: 1000;
+  --button-vertical-padding: 6;
+  --checkboxes-height-checkmark: 11.3;
+  --checkboxes-radius: 6.5;
+  --checkboxes-width-checkmark: 11.72;
+  --checkboxes-width: var(--radio-button-width);
+  --combo-button-font-size-chevron: 12.5;
+  --combo-button-inset: 2;
+  --combo-button-radius-button: 5.5;
+  --combo-button-width-button: 24;
+  --cursor-height: 18;
+  --dial-height-knob: 6;
+  --dial-inset-knob: 3;
+  --disclosure-font-size: 11;
+  --disclosure-height-symbol: 29;
+  --fields-font-size-search-glyph: 13;
+  --fields-inset-left: 8;
+  --fields-inset-right: 6;
+  --fields-leading-search-glyph: 15;
+  --global-font-size: 13;
+  --global-height: 28;
+  --global-radius: 7;
+  --menu-font-size-symbol: 13;
+  --menu-font-size: 13;
+  --menu-height: 24;
+  --menu-inset-bottom-header: 4;
+  --menu-inset-left-header: 18;
+  --menu-inset-separator: 18;
+  --menu-inset-top-header: 5;
+  --menu-width-symbol: 12;
+  --popup-font-size-chevron: 13;
+  --popup-inset-left: 14;
+  --radio-button-height-dash: 2;
+  --radio-button-spacing: 5;
+  --radio-button-width-dash: 8;
+  --radio-button-width-dot: 5;
+  --radio-button-width: 18;
+  --segmented-control-height-separator: 18;
+  --segmented-control-margins: 12;
+  --slider-knob-height-ticks-clicked: 20;
+  --slider-knob-height-ticks: 20;
+  --slider-knob-height: 20;
+  --slider-knob-inset: -2;
+  --slider-knob-width-ticks-clicked: 24;
+  --slider-knob-width-ticks: 24;
+  --slider-knob-width: 24;
+  --slider-track-inset-horizontal: 0;
+  --slider-track-inset-vertical: 0;
+  --slider-track-tick-spacing: 3;
+  --stepper-font-size: 12;
+  --stepper-radius: 7;
+  --stepper-width-separator: 15;
+  --stepper-width: 23;
+  --switch-height-track: var(--global-height);
+  --switch-inset-knob: 2;
+  --switch-width-knob: 38;
+  --switch-width-track: 64;
+  --test: 12;
+}
+
+:root[data-mode="xl"] {
+  --arrow-button-font-size: 13;
+  --button-padding-horizontal: 16;
+  --button-radius: 1000;
+  --button-vertical-padding: 10;
+  --checkboxes-height-checkmark: 11.3;
+  --checkboxes-radius: 6.5;
+  --checkboxes-width-checkmark: 11.72;
+  --checkboxes-width: var(--radio-button-width);
+  --combo-button-font-size-chevron: 13;
+  --combo-button-inset: 3;
+  --combo-button-radius-button: 6.5;
+  --combo-button-width-button: 30;
+  --cursor-height: 18;
+  --dial-height-knob: 7;
+  --dial-inset-knob: 3;
+  --disclosure-font-size: 13;
+  --disclosure-height-symbol: 38;
+  --fields-font-size-search-glyph: 13;
+  --fields-inset-left: 10;
+  --fields-inset-right: 8;
+  --fields-leading-search-glyph: 15;
+  --global-font-size: 13;
+  --global-height: 36;
+  --global-radius: 9;
+  --menu-font-size-symbol: 13;
+  --menu-font-size: 13;
+  --menu-height: 24;
+  --menu-inset-bottom-header: 4;
+  --menu-inset-left-header: 18;
+  --menu-inset-separator: 18;
+  --menu-inset-top-header: 5;
+  --menu-width-symbol: 12;
+  --popup-font-size-chevron: 13;
+  --popup-inset-left: 18;
+  --radio-button-height-dash: 2;
+  --radio-button-spacing: 7;
+  --radio-button-width-dash: 8;
+  --radio-button-width-dot: 5;
+  --radio-button-width: 18;
+  --segmented-control-height-separator: 20;
+  --segmented-control-margins: 14;
+  --slider-knob-height-ticks-clicked: 20;
+  --slider-knob-height-ticks: 20;
+  --slider-knob-height: 20;
+  --slider-knob-inset: -2;
+  --slider-knob-width-ticks-clicked: 24;
+  --slider-knob-width-ticks: 24;
+  --slider-knob-width: 24;
+  --slider-track-inset-horizontal: 0;
+  --slider-track-inset-vertical: 0;
+  --slider-track-tick-spacing: 3;
+  --stepper-font-size: 12;
+  --stepper-radius: 9;
+  --stepper-width-separator: 20;
+  --stepper-width: 30;
+  --switch-height-track: var(--global-height);
+  --switch-inset-knob: 3;
+  --switch-width-knob: 47;
+  --switch-width-track: 80;
+  --test: 12;
+}
+
+:root[data-mode="over-glass"] {
+  --mode-2: "Over-glass";
+}
